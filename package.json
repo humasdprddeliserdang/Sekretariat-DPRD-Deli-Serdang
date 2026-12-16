@@ -1,0 +1,40 @@
+{
+  "name": "sitaridig-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SITARIDIG (Sistem Tata Risalah Digital Sekretariat DPRD Kabupaten Deli Serdang) CHATBOT - Smart Assistant berbasis Next.js, Gemini API, dan file-based JSON/Markdown Knowledge Base",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "kb:extract": "tsx scripts/extract-documents.ts",
+    "kb:build": "tsx scripts/build-knowledge-base.ts",
+    "kb:build:public": "tsx scripts/build-knowledge-base.ts --scope=public",
+    "kb:validate": "tsx scripts/validate-knowledge-base.ts",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.10.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.92.0",
+    "mammoth": "^1.13.1",
+    "next": "^16.5.2",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^16.5.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.8.0"
+  }
+}

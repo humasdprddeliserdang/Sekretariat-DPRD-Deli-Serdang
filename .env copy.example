@@ -1,0 +1,33 @@
+# ==============================================================================
+# SITARIDIG CHATBOT - Environment Variables
+# Sistem Tata Risalah Digital Sekretariat DPRD Kabupaten Deli Serdang
+# ==============================================================================
+# PENTING: Jangan pernah menggunakan prefix NEXT_PUBLIC_ untuk variabel rahasia!
+# Semua variabel ini hanya dibaca di server (Next.js Route Handlers / Scripts).
+
+# Google Gemini API Key (WAJIB untuk embedding & chat generation)
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Model Konfigurasi Gemini (Opsional - memiliki nilai default)
+GEMINI_CHAT_MODEL=gemini-2.5-flash
+GEMINI_EMBEDDING_MODEL=gemini-embedding-001
+GEMINI_EMBEDDING_DIMENSIONS=768
+
+# Keamanan & Autentikasi Admin/ASN (WAJIB diubah di production!)
+# Gunakan string acak minimal 32 karakter (contoh: openssl rand -hex 32)
+AUTH_SESSION_SECRET=change-this-to-a-secure-random-secret-minimum-32-chars
+
+# Kredensial Admin & ASN Sekretariat DPRD Kabupaten Deli Serdang
+ADMIN_USERNAME=admin.sitaridig
+ADMIN_PASSWORD=GantiPasswordAdminYangKuat123!
+ASN_USERNAME=asn.sitaridig
+ASN_PASSWORD=GantiPasswordAsnYangKuat123!
+
+# Scope Deployment:
+# "full"   = mendukung mode PUBLIC dan INTERNAL (memerlukan login untuk INTERNAL)
+# "public" = hanya mode PUBLIC (dokumen internal tidak diekspos sama sekali)
+APP_DEPLOYMENT_SCOPE=full
+
+# Rate Limiting (Opsional)
+RATE_LIMIT_MAX_REQUESTS=20
+RATE_LIMIT_WINDOW_MS=60000
